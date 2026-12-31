@@ -2,6 +2,10 @@
 
 Go package for compiling the `Export` method of the go-whosonfirst-export package to a JavaScript-compatible WebAssembly (wasm) binary. It also provides a net/http middleware packages for appending the necessary static assets and HTML resources to use the wasm binary in web applications.
 
+## Deprecation notice
+
+This package has been deprecated and is no longer maintained. Its functionality has been merged in to the [whosonfirst/go-whosonfirst](https://github.com/whosonfirst/go-whosonfirst) package.
+
 ## Documentation
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/whosonfirst/go-whosonfirst-export-wasm.svg)](https://pkg.go.dev/github.com/whosonfirst/go-whosonfirst-export-wasm)
